@@ -99,6 +99,7 @@ export default function Home() {
             <a href="#market">시황</a><a href="#sector">주도섹터</a>
             <a href="#golden-cross">골든크로스</a><a href="#pick">쭌 Pick</a>
             <a href="#reports">리포트</a><a href="#modeling">기업모델링</a>
+            <a className="honghae-nav" href="/honghae">홍해리서치</a>
           </div>
           <div style={{display:'flex',alignItems:'center',gap:'16px'}}>
             <div className="nav-live">실시간</div>
@@ -111,6 +112,11 @@ export default function Home() {
       <div className="hero">
         <h1><span>쭌</span>이 정리하는 오늘의 시장</h1>
         <p>매일 시황 · 리포트 · 기업분석을 한 곳에서 — 실시간 연동</p>
+        <a className="honghae-entry" href="/honghae">
+          <span className="honghae-entry-icon">海</span>
+          <span><b>홍해리서치 데스크</b><small>7개 에이전트의 오늘 판단·후보·부족 데이터 보기</small></span>
+          <strong>열기</strong>
+        </a>
       </div>
 
       <div className="container">
